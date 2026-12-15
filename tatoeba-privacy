@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Listen tatoeba, send to ankidroid</title>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p><strong>Listen tatoeba, send to ankidroid</strong><br>
+  Package: com.snailp4el.android.tatoeba<br>
+  Developer: Petrushev<br>
+  Last updated: 15 December 2026</p>
+
+  <p>This policy describes how the Android app “Listen tatoeba, send to ankidroid” handles information.</p>
+  <p>The app helps you listen to English sentences from Tatoeba and, if you turn the option on, add a sentence to AnkiDroid on your device. The app has no user accounts and does not show ads.</p>
+
+  <h2>Information stored on your device</h2>
+  <p>The app stores sentences, your answers (known or unknown), settings, and downloaded audio on your phone. This data stays on the device. Uninstalling the app deletes it. The developer does not receive this data.</p>
+
+  <h2>Tatoeba</h2>
+  <p>When a sentence is shown, the app downloads its translation and audio from tatoeba.org and api.tatoeba.org. Those requests contain the sentence id. They are sent to Tatoeba so the app can play the sentence. The developer does not operate Tatoeba and does not receive those requests.</p>
+
+  <h2>AnkiDroid</h2>
+  <p>If you enable “Add phrases to anki”, the app asks for permission to write to the AnkiDroid database on your device. A card and its audio are then added only to AnkiDroid on that phone. They are not sent to the developer.</p>
+
+  <h2>Analytics</h2>
+  <p>The app uses Firebase Analytics, a Google service, to understand which screens are opened. Firebase may receive app activity (such as a screen view), an app-instance identifier, and basic device information such as the app version and device model. The app does not use the advertising identifier and does not use analytics for ads. This data is processed by Google under its terms: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+  <p>The developer does not sell personal information and does not share it with advertisers.</p>
+
+  <h2>Children</h2>
+  <p>The app is not directed at children under 13, and the developer does not knowingly collect personal information from them.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the updated text will be published on this page and the date above will be changed.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be sent to the developer via the contact address published on the app’s Google Play listing.</p>
+</body>
+</html>
